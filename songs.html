@@ -2113,7 +2113,7 @@ gtag('config', 'G-J90QD2SYRK');
       themeFilter.value = '';
       sharedSongId = song.id;
       currentPage = 1;
-      selectSong(song.id);
+      selectSong(song.id, true);
       requestAnimationFrame(() => {
         const card = document.getElementById(`song-${song.id}`);
         if (card) card.scrollIntoView({ behavior: 'smooth', block: 'start' });
